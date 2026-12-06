@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="468" height="252" preserveAspectRatio="xMinYMin meet" viewBox="0 0 468 252" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="468" height="252"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-252)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="134" y="222" width="200" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="188.4923095703125" y="231" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,462) scale(1,-1)">Usuario: texto e imagen</text>
+			<rect x="134" y="180" width="200" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="179.9014892578125" y="189" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,378) scale(1,-1)">Streamlit Community Cloud</text>
+			<rect x="134" y="138" width="200" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="199.0452880859375" y="147" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,294) scale(1,-1)">Cloudflare Tunnel</text>
+			<rect x="134" y="96" width="200" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="202.3387451171875" y="105" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">Flask y Waitress</text>
+			<rect x="134" y="54" width="200" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="205.374755859375" y="63" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,126) scale(1,-1)">Agente híbrido</text>
+			<path d="M 234,222 L 234,206 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 206, 231 211, 237 211" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 222, 231 217, 237 217" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 234,180 L 234,164 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 164, 231 169, 237 169" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 180, 231 175, 237 175" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 234,138 L 234,122 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 122, 231 127, 237 127" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 138, 231 133, 237 133" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 234,96 L 234,80 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 80, 231 85, 237 85" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 96, 231 91, 237 91" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<rect x="350" y="180" width="116" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<text x="379.374755859375" y="189" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,378) scale(1,-1)">GitHub: fuente</text>
+			<path d="M 350,193 L 334,193 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="334 193, 339 190, 339 196" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<rect x="350" y="96" width="116" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<text x="364.7327880859375" y="105" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">Métricas sin contenido</text>
+			<path d="M 334,109 L 350,109 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="350 109, 345 106, 345 112" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<rect x="0" y="0" width="140" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="28.6949462890625" y="9" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,18) scale(1,-1)">NLP: TF-IDF y SVM</text>
+			<rect x="164" y="0" width="140" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="189.807373046875" y="9" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,18) scale(1,-1)">Visión: EfficientNetB0</text>
+			<rect x="328" y="0" width="140" height="26" rx="4" ry="4" style="stroke: rgb(5%,46%,43%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,96%,95%); fill-rule: evenodd;"/>
+			<text x="363.6993408203125" y="9" style="font-family: ReportTimes; font-size: 9.5px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,18) scale(1,-1)">Chatbot y registro</text>
+			<path d="M 70,40 L 398,40 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 234,54 L 234,40 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 40, 231 45, 237 45" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 54, 231 49, 237 49" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 70,40 L 70,26 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="70 26, 67 31, 73 31" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="70 40, 67 35, 73 35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 234,40 L 234,26 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="234 26, 231 31, 237 31" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="234 40, 231 35, 237 35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<path d="M 398,40 L 398,26 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="398 26, 395 31, 401 31" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<polygon points="398 40, 395 35, 401 35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

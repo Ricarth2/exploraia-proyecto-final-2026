@@ -1,0 +1,16 @@
+flowchart TD
+    U["Usuario: texto e imagen de demostración"] --> S["Streamlit Community Cloud"]
+    S -->|"HTTPS y clave del servidor"| T["Cloudflare Tunnel"]
+    T --> F["Flask y Waitress"]
+    F --> A["Agente híbrido"]
+    A --> N["NLP: TF-IDF y SVM"]
+    A --> V["Visión: EfficientNetB0"]
+    A --> C["Chatbot: reglas y registro"]
+    N --> A
+    V --> A
+    C --> A
+    A --> R["Respuesta, traza y estado firmado"]
+    R --> F
+    F --> S
+    F --> M["Métricas sin contenido"]
+    G["GitHub: fuente y modelo"] -.-> S
