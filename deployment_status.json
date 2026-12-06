@@ -9,5 +9,8 @@
   "video_path": "ExploraIA_Demostracion_Final.webm",
   "video_duration_seconds": 389.704,
   "lms_submitted": false,
-  "status": "Integración real verificada. Community Cloud pendiente de aceptación de términos. Canvas sin presentar."
+  "status": "Integración real y GitHub verificados. Community Cloud pendiente de aceptación de términos. Canvas bloqueado por cierre de disponibilidad.",
+  "lms_status": "Tarea bloqueada; disponibilidad terminó 2026-12-05 23:59. No hay cargador ni recibo.",
+  "ci_url": "https://github.com/Ricarth2/exploraia-proyecto-final-2026/actions/runs/47668686294",
+  "ci_status": "completed successfully"
 }
