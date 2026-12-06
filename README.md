@@ -6,7 +6,9 @@ Prototipo educativo para coordinar un chatbot en español, un clasificador de in
 
 Se recuperaron el código del avance 2, el modelo entrenado y sus evidencias originales. Se implementaron la nueva API, interfaz y agente. Se ejecutaron 17 pruebas del núcleo, que incluyen las 18 conversaciones guionizadas originales. Las matrices y archivos CSV de las evaluaciones previas son consistentes.
 
-**Pendiente:** ejecución del entorno Flask/Streamlit/TensorFlow, pruebas HTTP reales, publicación GitHub, despliegue Community Cloud, túnel, video y entrega en Canvas. Consulta `deployment_status.json`. No se incluyen enlaces ficticios ni capturas simuladas. El informe de 18 páginas es una versión de revisión hasta completar esas evidencias.
+**Verificado el 6 de diciembre de 2026:** 12 casos Flask aprobados; 31 casos HTTP con modelos reales; recorrido web y video de 6:30. GitHub publicado. Streamlit y Flask se ejecutaron en Colab con Cloudflare. La URL temporal restaurada es https://vacation-adjustments-cord-hired.trycloudflare.com y requiere procesos activos.
+
+**Pendiente:** publicación específica en Streamlit Community Cloud y presentación en Canvas. Consulta `deployment_status.json`. Los resultados medidos están en `resultados_final/`. La interrupción por inactividad y el cambio de URL están documentados.
 
 | Componente | Resultado recuperado | Muestra |
 |---|---:|---:|

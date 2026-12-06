@@ -1,9 +1,13 @@
 {
-  "repository_url": null,
-  "application_url": null,
-  "api_url": null,
-  "cloud_verified": false,
-  "video_path": null,
+  "repository_url": "https://github.com/Ricarth2/exploraia-proyecto-final-2026",
+  "application_url": "https://vacation-adjustments-cord-hired.trycloudflare.com",
+  "api_url": "https://scholars-sagem-framed-sample.trycloudflare.com",
+  "cloud_verified": true,
+  "community_cloud_deployed": false,
+  "verified_date_local": "2026-12-06 America/Mexico_City",
+  "hosting": "Colab + Cloudflare Quick Tunnel; temporal, requiere procesos activos",
+  "video_path": "ExploraIA_Demostracion_Final.webm",
+  "video_duration_seconds": 389.704,
   "lms_submitted": false,
-  "status": "Pendiente de acceso a GitHub, navegador y ejecución con dependencias. No entregar como despliegue concluido."
+  "status": "Integración real verificada. Community Cloud pendiente de aceptación de términos. Canvas sin presentar."
 }
