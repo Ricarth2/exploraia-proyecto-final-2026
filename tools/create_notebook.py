@@ -6,25 +6,18 @@ cells=[]
 def md(s): cells.append({'cell_type':'markdown','metadata':{},'source':s.splitlines(True)})
 def code(s): cells.append({'cell_type':'code','execution_count':None,'metadata':{},'outputs':[],'source':s.splitlines(True)})
 md('''# ExploraIA - API, pruebas y Cloudflare Tunnel
-Versión de preparación; ejecutar y verificar antes de entregar. Usa un entorno Python compatible con TensorFlow 2.21 (recomendado 3.12). No subas fotografías identificables de pacientes. Este cuaderno no publica por sí solo la interfaz en Community Cloud.
+Procedimiento reproducible de despliegue. La ejecución documentada utilizó Python 3.13.18 y TensorFlow 2.21. No subas fotografías identificables de pacientes. Este cuaderno no publica por sí solo la interfaz en Community Cloud. Colab y los túneles son temporales.
 ''')
 code('''from google.colab import files
 from pathlib import Path
-import zipfile, os, sys
-uploaded=files.upload() # Selecciona ExploraIA_Proyecto_Final_Revision.zip
-assert len(uploaded)==1, 'Carga solo el paquete del proyecto'
-filename=next(iter(uploaded))
-base=Path('/content/ExploraIA_final_run');base.mkdir(exist_ok=True)
-with zipfile.ZipFile(filename) as z:
-    for name in z.namelist():
-        dest=(base/name).resolve()
-        if base.resolve() not in dest.parents:
-            raise ValueError('Ruta de archivo no válida')
-    z.extractall(base)
-project=base/'ExploraIA_Final'
+import os, sys, subprocess
+project=Path('/content/ExploraIA_Final')
+if not project.exists():
+    subprocess.run(['git','clone','--depth','1','https://github.com/Ricarth2/exploraia-proyecto-final-2026.git',str(project)],check=True)
 assert (project/'api.py').is_file()
 os.chdir(project)
 print('Python:',sys.version)
+print('Commit:',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
 ''')
 code('''%pip -q install -r requirements-api.txt pytest
 import nltk
@@ -68,14 +61,22 @@ code('''import urllib.request, stat, re
 binary=Path('/content/cloudflared')
 urllib.request.urlretrieve('https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64',binary)
 binary.chmod(binary.stat().st_mode | stat.S_IXUSR)
-tunnel=subprocess.Popen([str(binary),'tunnel','--url','http://127.0.0.1:5000'],
-                         stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
-api_public=None
-for line in tunnel.stdout:
-    match=re.search(r'https://[a-z0-9-]+\\.trycloudflare\\.com',line)
-    if match:
-        api_public=match.group(0);break
-assert api_public, 'El túnel no proporcionó una URL'
+processes=[]
+def open_tunnel(port):
+    log=Path('/content/tunnel_'+str(port)+'.log')
+    handle=log.open('w')
+    process=subprocess.Popen([str(binary),'tunnel','--url','http://127.0.0.1:'+str(port),'--protocol','http2'],stdout=handle,stderr=subprocess.STDOUT)
+    processes.append(process)
+    for _ in range(60):
+        text=log.read_text()
+        match=re.search(r'https://[a-z0-9-]+\\.trycloudflare\\.com',text)
+        if match:return match.group(0)
+        if process.poll() is not None:
+            raise RuntimeError(text[-2000:])
+        time.sleep(1)
+    process.terminate()
+    raise RuntimeError('Sin URL en 60 s. Revisa el log; ante 429 espera antes de reintentar.')
+api_public=open_tunnel(5000)
 print('API_BASE_URL:',api_public)
 ''')
 md('''Configura en los secretos de Community Cloud la URL anterior y `EXPLORAIA_API_KEY` con el valor de la variable de entorno. Consúltala solo de forma privada, no la incluyas en capturas, video o repositorio. Publica `app.py` desde tu repositorio GitHub. Cuando la web sea accesible, prueba las funciones desde su URL pública y guarda capturas reales.
@@ -84,5 +85,21 @@ code('''subprocess.run([sys.executable,'tools/smoke.py','--url',api_public,'--im
                 '--output','resultados_final/smoke_public_http.json'],check=True)
 # Descarga la evidencia recién ejecutada; no contiene claves ni el token de sesión.
 files.download('resultados_final/smoke_public_http.json')
+''')
+md('''## Interfaz temporal opcional
+Para una demostración previa a Community Cloud puedes ejecutar también Streamlit en Colab. La misma clave se transmite por variables de entorno, sin imprimirse. La URL de la interfaz deja de funcionar cuando termina la sesión.
+''')
+code('''subprocess.run([sys.executable,'-m','pip','install','-q','-r','requirements.txt'],check=True)
+os.environ['API_BASE_URL']=api_public
+ui_log=open('/content/exploraia_ui.log','w')
+frontend=subprocess.Popen([sys.executable,'-m','streamlit','run','app.py','--server.port','8501','--server.headless','true','--browser.gatherUsageStats','false'],stdout=ui_log,stderr=ui_log)
+for _ in range(40):
+    try:
+        if requests.get('http://127.0.0.1:8501/_stcore/health',timeout=2).ok:break
+    except requests.RequestException:pass
+    time.sleep(1)
+else:raise RuntimeError('Streamlit no inició; revisa el log')
+ui_public=open_tunnel(8501)
+print('INTERFAZ_PUBLICA:',ui_public)
 ''')
 (root/'ExploraIA_Despliegue.ipynb').write_text(json.dumps({'cells':cells,'metadata':{'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'},'language_info':{'name':'python'}},'nbformat':4,'nbformat_minor':5},ensure_ascii=False,indent=2),'utf-8')

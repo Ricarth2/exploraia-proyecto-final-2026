@@ -10,6 +10,7 @@ from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle
+from reportlab.platypus import Image as ReportImage
 from reportlab.graphics.shapes import Drawing, Rect, String, Line, Polygon
 from reportlab.graphics import renderPDF, renderSVG
 
@@ -94,6 +95,7 @@ def classification(m):
     return t
 
 def blocks(token):
+    if token=='EVIDENCE':return ReportImage(str(DOCS/'evidencias/video_145.png'),width=420,height=420*1378/1600)
     if token=='ARCH':return architecture()
     if token=='TEXT_METRICS':return classification(mt)
     if token=='VISION_METRICS':return classification(mv)
@@ -105,20 +107,21 @@ def blocks(token):
                       ['/v1/agent','POST','Inferencia y diálogo coordinados.'],
                       ['/v1/metrics','GET','Ventana de errores y latencias.']],[120,58,290])
     if token=='STATUS':
-        return table([['Producto externo','Estado verificado'],['Repositorio GitHub','Pendiente de publicación y enlace.'],
-                      ['URL Streamlit y API','Pendiente de despliegue y prueba externa.'],
-                      ['Capturas y video','Pendientes de ejecución y grabación.'],
-                      ['Presentación en Canvas','No realizada; sin recibo.']],[175,293])
+        return table([['Producto externo','Estado verificado'],['Repositorio GitHub','Publicado: Ricarth2/exploraia-proyecto-final-2026.'],
+                      ['URL Streamlit y API','Colab y túneles verificados; Community Cloud pendiente.'],
+                      ['Capturas y video','Video real de 389.704 s y fotogramas verificados.'],
+                      ['Presentación en Canvas','Bloqueada por fecha; sin carga ni recibo.']],[175,293])
     if token=='TESTS':
         return table([['Verificación','Estado','Alcance'],['Núcleo del agente','17/17','Dobles y conversaciones de regresión.'],
                       ['Chatbot original','18/18','66 turnos guionizados del avance.'],
                       ['Métricas previas','Consistentes','Matrices, predicciones y manifiesto.'],
-                      ['Contrato Flask','Pendiente','12 casos escritos con dobles.'],
-                      ['HTTP y web reales','Pendiente','Modelos, red, navegador y nube.']],[145,75,248])
+                      ['Contrato Flask','12/12','Contrato y errores con dobles.'],
+                      ['HTTP real','31/31','API pública con SVM y CNN reales.'],
+                      ['Recorrido web','Verificado','NLP, imagen, registro, error y cancelación; video.']],[145,75,248])
     if token=='ROADMAP':
         return table([['Prioridad y acción','Criterio de cierre'],
-                      ['P0. Ejecutar y publicar','Pruebas HTTP aprobadas, URL y commit verificados.'],
-                      ['P0. Completar entrega','Capturas reales, video de 5-10 min y recibo Canvas.'],
+                      ['P0. Community Cloud','Interfaz publicada, secretos y prueba desde URL estable.'],
+                      ['P0. Completar entrega','Archivos revisados y recibo Canvas.'],
                       ['P1. Mejorar NLP','Corpus independiente; F1, cobertura y rechazos reportados.'],
                       ['P1. Validar visión','Datos externos y partición por paciente; errores por subgrupo.'],
                       ['P1. Operación persistente','Backend supervisado y URL estable durante revisión.'],
@@ -130,7 +133,7 @@ def footer(canvas,doc):
     canvas.setStrokeColor(colors.HexColor('#CED9E0'));canvas.setLineWidth(.4)
     canvas.line(72,51,540,51)
     canvas.setFont(FONT,8.5);canvas.setFillColor(NAVY)
-    canvas.drawString(72,38,'ExploraIA - Revisión técnica. Despliegue y entrega pendientes.')
+    canvas.drawString(72,38,'ExploraIA - Informe técnico. Evidencias verificadas al 6 de diciembre de 2026.')
     canvas.drawRightString(540,38,str(doc.page))
     canvas.restoreState()
 
@@ -148,9 +151,9 @@ for i,page in enumerate(pages):
             story.append(blocks(block[2:-2]));story.append(Spacer(1,7))
         else:story.append(para(block.replace('\n',' '),'ReportRef' if i==17 else 'BodyReport'))
     if i<len(pages)-1:story.append(PageBreak())
-pdf=DOCS/'ExploraIA_Informe_Tecnico_Revision.pdf'
+pdf=DOCS/'ExploraIA_Informe_Tecnico_Final.pdf'
 doc=SimpleDocTemplate(str(pdf),pagesize=letter,rightMargin=72,leftMargin=72,topMargin=62,bottomMargin=62,
-                      title='ExploraIA - Informe técnico de revisión',author='Ricardo Arturo Mc Donald Hernández')
+                      title='ExploraIA - Informe técnico final',author='Ricardo Arturo Mc Donald Hernández')
 doc.build(story,onFirstPage=footer,onLaterPages=footer)
 arch=architecture()
 renderPDF.drawToFile(arch,str(DOCS/'ExploraIA_Arquitectura.pdf'))
