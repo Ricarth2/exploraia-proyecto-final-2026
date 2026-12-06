@@ -1,0 +1,78 @@
+{
+  "utc": "2026-12-06T06:29:49.079400+00:00",
+  "python": "3.13.18",
+  "scope": "Coordinación con dobles explícitos y 18 conversaciones originales; sin CNN, SVM, Flask ni navegador.",
+  "seconds": 0.011565125999993597,
+  "tests": 17,
+  "successful": true,
+  "rows": [
+    {
+      "test": "test_core.CoreTests.test_abstention_hides_label",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_all_18_original_scripted_conversations",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_cancel_clears_data",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_closed_session_needs_restart",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_commands_bypass_nlp",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_context_rejects_html",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_context_rejects_unknown_fields",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_context_rejects_wrong_type",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_empty_text",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_independent_sessions",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_injection_is_data",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_missing_image_requests_image",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_missing_model_is_explicit",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_no_substring_intent_match",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_registration_preserves_state",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_unknown_intent_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "test_core.CoreTests.test_visual_route_and_user_provenance",
+      "status": "passed"
+    }
+  ]
+}

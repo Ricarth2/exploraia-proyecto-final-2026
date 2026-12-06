@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18",
+  "tensorflow": "2.21.0",
+  "sklearn": "1.6.1",
+  "nltk": "3.9.1",
+  "sample_original": "laseration_120.png",
+  "sample_partition": "prueba",
+  "sample_url": "https://huggingface.co/datasets/rupeshsah/wound/resolve/540a4df51ee02acc927c9379de98f8c64e434aee/images/laseration_120.png",
+  "api_pytest_exit": 0
+}

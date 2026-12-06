@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "artifact": "texto",
+      "n": 40,
+      "accuracy_from_matrix": 0.75,
+      "accuracy_from_csv": 0.75,
+      "consistent": true
+    },
+    {
+      "artifact": "vision",
+      "n": 91,
+      "accuracy_from_matrix": 0.9230769230769231,
+      "accuracy_from_csv": 0.9230769230769231,
+      "consistent": true
+    }
+  ],
+  "perceptual_groups_disjoint": true,
+  "original_chatbot_conversations_correct": 18,
+  "original_chatbot_conversations_total": 18,
+  "note": "Verifica consistencia de evidencia recuperada, no repite inferencia visual ni valida pacientes externos."
+}

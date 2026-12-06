@@ -1,0 +1,444 @@
+{
+  "url": "https://grades-grab-const-cameron.trycloudflare.com",
+  "real_inference": true,
+  "cases": [
+    {
+      "case": "health",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 303.0400100000179,
+      "request_id": null,
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "ready_loads_real_models",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 115.90264800008754,
+      "request_id": null,
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "nlp_real",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 47.495488000095065,
+      "request_id": "fe303deda44c475ab5452a787149b38d",
+      "intencion": "fotografia",
+      "trace": [
+        "validar_entrada",
+        "clasificador_nlp",
+        "planificar_fotografia",
+        "consultar_base_conocimiento"
+      ],
+      "visual": null
+    },
+    {
+      "case": "vision_real",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 550.218705999896,
+      "request_id": "8bb7c010afea4f8e9e1f23e29f37938d",
+      "intencion": "clasificar",
+      "trace": [
+        "validar_entrada",
+        "planificar_clasificar",
+        "inferir_vision",
+        "comunicar_estimacion"
+      ],
+      "visual": {
+        "abstencion": false,
+        "advertencia": "Softmax no calibrado. No es diagnóstico ni probabilidad clínica.",
+        "categoria": "laceración",
+        "puntaje": 0.7689864039421082,
+        "puntajes": {
+          "abrasión": 0.012897493317723274,
+          "hematoma": 0.014595197513699532,
+          "laceración": 0.7689864039421082,
+          "quemadura": 0.16936235129833221,
+          "sin lesión etiquetada": 0.03415854647755623
+        },
+        "umbral": 0.6
+      }
+    },
+    {
+      "case": "start_registration",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 36.201400999971156,
+      "request_id": "75d19d07d9284039a6d4b9640b3343cb",
+      "intencion": "registrar",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "registration_state",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 59.45734800002356,
+      "request_id": "8079bb611a33460f9e922701d36ba00b",
+      "intencion": "dato_registro",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "image_missing",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 40.66696999996111,
+      "request_id": "d59fa41834c84d39a9277f6192474a21",
+      "intencion": "clasificar",
+      "trace": [
+        "validar_entrada",
+        "planificar_clasificar",
+        "solicitar_imagen"
+      ],
+      "visual": null
+    },
+    {
+      "case": "bad_image",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "latency_ms": 37.49908500003585,
+      "request_id": "8f76d3d36926499e95da518ef4facaa2",
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "no_consent",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "latency_ms": 51.009101000090595,
+      "request_id": "78e0703243ee4dbab40c92a14edf9bd9",
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "unauthorized",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "latency_ms": 36.731278000047496,
+      "request_id": "b091efd155614e468d19633b90b76444",
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "tampered_state",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "latency_ms": 34.06789099994967,
+      "request_id": "9c6852c6c39542f68d1a92d23679ef2b",
+      "intencion": null,
+      "trace": null,
+      "visual": null
+    },
+    {
+      "case": "warm_chat_0",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 51.4290250000613,
+      "request_id": "b348ab3e687047c186aad0301d356767",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_1",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 46.43610200002968,
+      "request_id": "b407654dadba4bb9855d2714a1ad04db",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_2",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 40.36720499993862,
+      "request_id": "8117853a2f80447ea99b2e0527f47ff8",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_3",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 52.127256999938254,
+      "request_id": "476677b229d14ab98389181bc5e83ab8",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_4",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 34.3126120000079,
+      "request_id": "586e1f2841934486b9f5bbf9003f0047",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_5",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 44.03960900003767,
+      "request_id": "e97de6c8ba0747b681066abdb021d57d",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_6",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 33.662029999959486,
+      "request_id": "bc492b1e65a542f78259aabdbedd8c88",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_7",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 40.98051100004341,
+      "request_id": "18201a77c5ef4c278711eda38fca13e4",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_8",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 63.922999000055825,
+      "request_id": "bff2a89587d44fd78b74fae0ca18cade",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_9",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 39.363303999948585,
+      "request_id": "cedcbe1e30114ca69388567f54686e88",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_10",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 32.66298799997003,
+      "request_id": "375590abc8a64c26bd3d00cd72ff11b7",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_11",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 33.24649299997873,
+      "request_id": "47fdaab29f8849359019fb07b3d717de",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_12",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 36.229285999979766,
+      "request_id": "b08776d1af8a4478b1e771aef9cfbb5e",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_13",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 39.74364999999125,
+      "request_id": "1956b1ca45f8417abb1cbf87e03ac31a",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_14",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 39.86161499994978,
+      "request_id": "39726562b1174a62a58e04d5e6c7fa47",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_15",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 40.223240000045735,
+      "request_id": "00a6627d37d34255b3f175cdbe9c6b39",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_16",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 44.619875000080356,
+      "request_id": "4eada1c15756429499cdeffd0e69c94d",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_17",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 53.1193209999401,
+      "request_id": "9238cc50cef94326a1203d2fa6bd20fc",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_18",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 42.83841999995275,
+      "request_id": "4839b6a4c24a44ff98e5c2b40006961d",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    },
+    {
+      "case": "warm_chat_19",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "latency_ms": 64.1971200000171,
+      "request_id": "ae9b3df244da4457b73ee0b7f23cb51c",
+      "intencion": "ayuda",
+      "trace": [
+        "validar_entrada",
+        "dialogo_estado"
+      ],
+      "visual": null
+    }
+  ],
+  "all_passed": true,
+  "warm_control_p50_ms": 40.673857999991014,
+  "warm_control_p95_ms": 63.922999000055825,
+  "note": "Las 20 repeticiones miden comando ayuda; no estiman latencia CNN ni capacidad concurrente."
+}
