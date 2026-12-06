@@ -28,3 +28,6 @@ Graba entre 5 y 10 minutos siguiendo `GUION_VIDEO.md`. Verifica duración, audio
 Carga el PDF y el ZIP que incluya enlaces y evidencias terminadas. Comprueba que aparecen en el área de archivos y que no exceden los límites. La casilla de licencia y autoría debe revisarse con el estudiante antes de aceptarla. Después de presentar la tarea, verifica el recibo y la hora de entrega.
 
 Estado al 6 de diciembre: GitHub y el despliegue temporal Colab/Cloudflare fueron comprobados. Video WebM de 389.704 s validado. Community Cloud y presentación en Canvas pendientes; ver deployment_status.json. Una sesión inactiva de Colab se desconectó y se restauró con nuevas URLs.
+
+
+Actualización: Canvas muestra Tarea bloqueada desde el cierre del 5 de diciembre de 2026 a las 23:59. No permite cargar archivos ni presentar. Se necesita habilitación de entrega tardía por el docente. GitHub Actions: dos ejecuciones completadas correctamente.

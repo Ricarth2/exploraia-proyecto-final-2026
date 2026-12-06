@@ -14,7 +14,7 @@ Las evaluaciones originales registraron 84/91 aciertos visuales y 30/40 textuale
 ## Estado verificable de la entrega
 El repositorio está publicado en GitHub. La API y Streamlit se ejecutaron en Colab y fueron accesibles mediante Cloudflare. Se recorrieron desde la web el NLP, la clasificación visual, el registro, la validación de una medida negativa y la cancelación. La demostración grabada dura 389.704 segundos, dentro del intervalo solicitado de 5 a 10 minutos.
 
-La interfaz de Community Cloud sigue pendiente de aceptación de sus términos y publicación. La URL comprobada corresponde al despliegue temporal con túnel, no a Community Cloud. Colab se desconectó durante una pausa y la aplicación se restableció con nuevas URLs; esta incidencia demuestra la limitación de disponibilidad. Canvas aún no tiene recibo de entrega.
+La interfaz de Community Cloud sigue pendiente de aceptación de sus términos y publicación. La URL comprobada corresponde al despliegue temporal con túnel, no a Community Cloud. Colab se desconectó durante una pausa y la aplicación se restableció con nuevas URLs; esta incidencia demuestra la limitación de disponibilidad. Canvas muestra Tarea bloqueada: la disponibilidad terminó el 5 de diciembre de 2026 a las 23:59. No se cargaron archivos ni existe recibo; se requiere habilitación de entrega tardía.
 
 El informe presenta problema, arquitectura, módulos, agente, web, API, despliegue, pruebas, análisis, ética, conclusiones, referencias y evidencia visual. Se conservan métricas previas y resultados nuevos en directorios distintos para facilitar su auditoría.
 <!-- PAGE -->
@@ -237,7 +237,7 @@ El túnel y la sesión temporal representan un límite de disponibilidad indepen
 ## Mantenibilidad
 Las responsabilidades se distribuyen en interfaz, API, agente, adaptadores y chatbot. Los modelos tienen archivos y contratos identificados. La huella visual detecta cambios accidentales; el manifiesto del dataset permite revisar particiones. Se preservó el código original en legacy para comparar resultados sin confundir versiones.
 
-El repositorio incluye una configuración de integración continua para pruebas del núcleo y del contrato Flask; su ejecución en GitHub está pendiente. Las dependencias principales de NLP y TensorFlow están especificadas, pero las demás usan intervalos de versión. Antes de una liberación estable se debe producir un archivo de versiones exactas desde un entorno probado y verificar reconstrucción completa.
+El repositorio incluye una configuración de integración continua para pruebas del núcleo y del contrato Flask; dos ejecuciones en GitHub Actions finalizaron correctamente, incluida la del commit 3140266d382e2fa1557eaffab714e2e14d1b02bd. Las dependencias principales de NLP y TensorFlow están especificadas, pero las demás usan intervalos de versión. Antes de una liberación estable se debe producir un archivo de versiones exactas desde un entorno probado y verificar reconstrucción completa.
 <!-- PAGE -->
 # 15. Consideraciones éticas
 El principal riesgo es atribuir significado clínico a una etiqueta visual limitada. Un acierto en una colección pequeña no prueba capacidad de diagnóstico. La interfaz debe mostrar el alcance, la abstención y la procedencia de los campos. La revisión humana es una parte esencial del uso previsto, y no un aviso que permita extender el sistema a decisiones que no fueron evaluadas.
@@ -261,7 +261,7 @@ ExploraIA cuenta con una base previa evaluada y una implementación nueva que co
 
 La calidad visual recuperada supera su línea base mayoritaria dentro de la prueba disponible; el módulo de intenciones presenta un desempeño más limitado y errores que afectan consultas libres. Las conversaciones guionizadas del chatbot se mantienen, pero no sustituyen un estudio de usuarios. La ausencia de validación externa y de independencia por paciente limita cualquier interpretación más amplia.
 
-La integración se ejecutó con dependencias y modelos reales, repositorio publicado, pruebas HTTP, acceso web y video funcional. El cierre completo de la rúbrica requiere aún publicar en Community Cloud y verificar la entrega en Canvas. La URL temporal no asegura disponibilidad al evaluador; esa limitación permanece explícita y se propone una operación persistente como mejora prioritaria.
+La integración se ejecutó con dependencias y modelos reales, repositorio publicado, pruebas HTTP, acceso web y video funcional. El cierre completo de la rúbrica requiere aún publicar en Community Cloud y obtener la reapertura de Canvas para cargar y presentar la entrega. La URL temporal no asegura disponibilidad al evaluador; esa limitación permanece explícita y se propone una operación persistente como mejora prioritaria.
 
 {{ROADMAP}}
 
