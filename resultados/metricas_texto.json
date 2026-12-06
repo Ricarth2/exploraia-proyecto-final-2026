@@ -1,0 +1,298 @@
+{
+  "accuracy": 0.75,
+  "precision_macro": 0.8288095238095238,
+  "recall_macro": 0.75,
+  "f1_macro": 0.7385209235209235,
+  "reporte": {
+    "anatomia": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "ayuda": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1-score": 0.4,
+      "support": 4.0
+    },
+    "clasificar": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "despedida": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "fotografia": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "limites": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "medicion": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "privacidad": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 4.0
+    },
+    "registrar": {
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1-score": 0.7272727272727273,
+      "support": 4.0
+    },
+    "saludo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 0.75,
+    "macro avg": {
+      "precision": 0.8288095238095238,
+      "recall": 0.75,
+      "f1-score": 0.7385209235209235,
+      "support": 40.0
+    },
+    "weighted avg": {
+      "precision": 0.8288095238095238,
+      "recall": 0.75,
+      "f1-score": 0.7385209235209235,
+      "support": 40.0
+    }
+  },
+  "matriz": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "etiquetas": [
+    "anatomia",
+    "ayuda",
+    "clasificar",
+    "despedida",
+    "fotografia",
+    "limites",
+    "medicion",
+    "privacidad",
+    "registrar",
+    "saludo"
+  ],
+  "n_entrenamiento": 120,
+  "n_validacion": 40,
+  "n_prueba": 40,
+  "vocabulario": 363,
+  "umbral_score": -0.4,
+  "umbral_margen": 0.4,
+  "cobertura_prueba": 0.775,
+  "acierto_entre_aceptadas": 0.8387096774193549,
+  "rechazo_fuera_dominio_prueba": 4,
+  "n_fuera_dominio_prueba": 5,
+  "errores": [
+    {
+      "texto": "me perdí con los comandos",
+      "real": "ayuda",
+      "predicha": "despedida"
+    },
+    {
+      "texto": "dime qué solicitudes admites",
+      "real": "ayuda",
+      "predicha": "despedida"
+    },
+    {
+      "texto": "no sé utilizar este asistente",
+      "real": "ayuda",
+      "predicha": "privacidad"
+    },
+    {
+      "texto": "qué hago si la imagen sale borrosa",
+      "real": "fotografia",
+      "predicha": "despedida"
+    },
+    {
+      "texto": "cómo registro una lesión en el dorso de la mano",
+      "real": "anatomia",
+      "predicha": "registrar"
+    },
+    {
+      "texto": "quiero registrar el eje perpendicular en centímetros",
+      "real": "medicion",
+      "predicha": "registrar"
+    },
+    {
+      "texto": "tu clasificación sustituye la exploración física",
+      "real": "limites",
+      "predicha": "clasificar"
+    },
+    {
+      "texto": "me recetarás algo para esta lesión",
+      "real": "limites",
+      "predicha": "registrar"
+    },
+    {
+      "texto": "cómo anonimizo las imágenes para el ejercicio",
+      "real": "privacidad",
+      "predicha": "despedida"
+    },
+    {
+      "texto": "puedo usar imágenes públicas para la demostración",
+      "real": "privacidad",
+      "predicha": "fotografia"
+    }
+  ],
+  "preprocesamiento_ejemplo": {
+    "entrada": "No medir sin escala en antebrazo derecho",
+    "normalizada": "no medir sin escala en antebrazo derecho",
+    "tokens": [
+      "no",
+      "medir",
+      "sin",
+      "escala",
+      "en",
+      "antebrazo",
+      "derecho"
+    ],
+    "salida": [
+      "no",
+      "med",
+      "sin",
+      "escal",
+      "antebraz",
+      "derech"
+    ]
+  }
+}

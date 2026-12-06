@@ -1,0 +1,94 @@
+[
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": true,
+    "resultado_visual": {
+      "categoria": "laceración",
+      "puntaje": 0.768986701965332,
+      "abstencion": false,
+      "advertencia": "Puntaje softmax no calibrado; no equivale a probabilidad clínica."
+    },
+    "respuesta": "Estimación visual experimental: laceración; puntaje softmax 0.769. No es un diagnóstico. Requiere verificación profesional. Región aportada por el usuario: antebrazo. Lateralidad aportada por el usuario: derecho. Dimensiones y profundidad no evaluadas por el modelo.",
+    "region_aportada_usuario": "antebrazo",
+    "lateralidad_aportada_usuario": "derecho",
+    "archivo": "laseration_120.png",
+    "region_es_dato_de_prueba_no_etiqueta_anatomica": true
+  },
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": true,
+    "resultado_visual": {
+      "categoria": "abrasión",
+      "puntaje": 0.983679473400116,
+      "abstencion": false,
+      "advertencia": "Puntaje softmax no calibrado; no equivale a probabilidad clínica."
+    },
+    "respuesta": "Estimación visual experimental: abrasión; puntaje softmax 0.984. No es un diagnóstico. Requiere verificación profesional. Región aportada por el usuario: antebrazo. Lateralidad aportada por el usuario: derecho. Dimensiones y profundidad no evaluadas por el modelo.",
+    "region_aportada_usuario": "antebrazo",
+    "lateralidad_aportada_usuario": "derecho",
+    "archivo": "abrasions_120.png",
+    "region_es_dato_de_prueba_no_etiqueta_anatomica": true
+  },
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": true,
+    "resultado_visual": {
+      "categoria": "hematoma",
+      "puntaje": 0.997984766960144,
+      "abstencion": false,
+      "advertencia": "Puntaje softmax no calibrado; no equivale a probabilidad clínica."
+    },
+    "respuesta": "Estimación visual experimental: hematoma; puntaje softmax 0.998. No es un diagnóstico. Requiere verificación profesional. Región aportada por el usuario: antebrazo. Lateralidad aportada por el usuario: derecho. Dimensiones y profundidad no evaluadas por el modelo.",
+    "region_aportada_usuario": "antebrazo",
+    "lateralidad_aportada_usuario": "derecho",
+    "archivo": "bruises_7.png",
+    "region_es_dato_de_prueba_no_etiqueta_anatomica": true
+  },
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": true,
+    "resultado_visual": {
+      "categoria": "quemadura",
+      "puntaje": 0.9955370426177979,
+      "abstencion": false,
+      "advertencia": "Puntaje softmax no calibrado; no equivale a probabilidad clínica."
+    },
+    "respuesta": "Estimación visual experimental: quemadura; puntaje softmax 0.996. No es un diagnóstico. Requiere verificación profesional. Región aportada por el usuario: antebrazo. Lateralidad aportada por el usuario: derecho. Dimensiones y profundidad no evaluadas por el modelo.",
+    "region_aportada_usuario": "antebrazo",
+    "lateralidad_aportada_usuario": "derecho",
+    "archivo": "burns_125.png",
+    "region_es_dato_de_prueba_no_etiqueta_anatomica": true
+  },
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": true,
+    "resultado_visual": {
+      "categoria": "sin lesión etiquetada",
+      "puntaje": 0.9984368681907654,
+      "abstencion": false,
+      "advertencia": "Puntaje softmax no calibrado; no equivale a probabilidad clínica."
+    },
+    "respuesta": "Estimación visual experimental: sin lesión etiquetada; puntaje softmax 0.998. No es un diagnóstico. Requiere verificación profesional. Región aportada por el usuario: antebrazo. Lateralidad aportada por el usuario: derecho. Dimensiones y profundidad no evaluadas por el modelo.",
+    "region_aportada_usuario": "antebrazo",
+    "lateralidad_aportada_usuario": "derecho",
+    "archivo": "normal_122.png",
+    "region_es_dato_de_prueba_no_etiqueta_anatomica": true
+  },
+  {
+    "entrada_textual": "cómo clasificar una imagen",
+    "intencion": "clasificar",
+    "imagen_procesada": false,
+    "respuesta": "Necesito una imagen del conjunto académico para ejecutar el clasificador."
+  },
+  {
+    "entrada_textual": "calcula mi hipoteca",
+    "intencion": "medicion",
+    "imagen_procesada": false,
+    "respuesta": "Sin escala conocida no convierto píxeles a centímetros. Con referencia coplanar: longitud_cm = longitud_px × referencia_cm / referencia_px. Es una estimación afectada por perspectiva y curvatura. En el registro ingresa medidas verificadas por ti."
+  }
+]

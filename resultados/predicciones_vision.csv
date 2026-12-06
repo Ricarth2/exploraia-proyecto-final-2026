@@ -1,0 +1,92 @@
+archivo,real,predicha,puntaje
+laseration_120.png,laceración,laceración,0.7689861
+abrasions_120.png,abrasión,abrasión,0.9836795
+laseration_95.png,laceración,abrasión,0.6067617
+bruises_7.png,hematoma,hematoma,0.9979847
+burns_125.png,quemadura,quemadura,0.995537
+normal_122.png,sin lesión etiquetada,sin lesión etiquetada,0.99843687
+bruises_35.png,hematoma,hematoma,0.74788
+normal_13.png,sin lesión etiquetada,sin lesión etiquetada,0.9825557
+abrasions_69.png,abrasión,quemadura,0.72420335
+bruises_108.png,hematoma,hematoma,0.9972431
+burns_120.png,quemadura,quemadura,0.9808059
+burns_41.png,quemadura,quemadura,0.99215066
+laseration_49.png,laceración,laceración,0.99602836
+laseration_12.png,laceración,hematoma,0.75508046
+bruises_119.png,hematoma,hematoma,0.9993238
+burns_56.png,quemadura,quemadura,0.99997085
+bruises_160.png,hematoma,hematoma,0.9908916
+laseration_28.png,laceración,laceración,0.9979978
+laseration_30.png,laceración,laceración,0.98473483
+laseration_81.png,laceración,laceración,0.99692076
+abrasions_42.png,abrasión,abrasión,0.9900662
+bruises_198.png,hematoma,hematoma,0.99706864
+normal_18.png,sin lesión etiquetada,sin lesión etiquetada,0.93643266
+burns_117.png,quemadura,quemadura,0.9844195
+normal_12.png,sin lesión etiquetada,sin lesión etiquetada,0.98451215
+bruises_3.png,hematoma,hematoma,0.78283906
+laseration_18.png,laceración,laceración,0.9964593
+bruises_203.png,hematoma,hematoma,0.67963576
+laseration_40.png,laceración,laceración,0.5780515
+bruises_89.png,hematoma,hematoma,0.9882257
+abrasions_64.png,abrasión,abrasión,0.9959286
+normal_30.png,sin lesión etiquetada,sin lesión etiquetada,0.9252214
+laseration_67.png,laceración,laceración,0.9891167
+bruises_131.png,hematoma,hematoma,0.45751056
+abrasions_128.png,abrasión,abrasión,0.9886331
+normal_73.png,sin lesión etiquetada,sin lesión etiquetada,0.9981487
+laseration_74.png,laceración,laceración,0.99654794
+burns_33.png,quemadura,quemadura,0.98749596
+normal_39.png,sin lesión etiquetada,sin lesión etiquetada,0.9922465
+bruises_99.png,hematoma,hematoma,0.9989236
+normal_154.png,sin lesión etiquetada,sin lesión etiquetada,0.9990472
+burns_105.png,quemadura,abrasión,0.8377096
+burns_54.png,quemadura,quemadura,0.98895913
+normal_168.png,sin lesión etiquetada,sin lesión etiquetada,0.9998202
+bruises_170.png,hematoma,hematoma,0.9935682
+bruises_118.png,hematoma,hematoma,0.99173737
+abrasions_162.png,abrasión,abrasión,0.85753864
+bruises_27.png,hematoma,hematoma,0.996767
+bruises_230.png,hematoma,hematoma,0.9939764
+normal_146.png,sin lesión etiquetada,sin lesión etiquetada,0.996226
+bruises_215.png,hematoma,hematoma,0.3748153
+burns_52.png,quemadura,quemadura,0.97268367
+bruises_24.png,hematoma,hematoma,0.99169743
+bruises_41.png,hematoma,abrasión,0.92815983
+burns_80.png,quemadura,quemadura,0.9951782
+bruises_58.png,hematoma,hematoma,0.99586594
+normal_54.png,sin lesión etiquetada,sin lesión etiquetada,0.9966603
+normal_137.png,sin lesión etiquetada,sin lesión etiquetada,0.98723966
+bruises_143.png,hematoma,hematoma,0.98452383
+bruises_42.png,hematoma,hematoma,0.99596405
+laseration_17.png,laceración,laceración,0.9839071
+abrasions_107.png,abrasión,laceración,0.8062923
+burns_127.png,quemadura,quemadura,0.61714566
+bruises_1.png,hematoma,hematoma,0.9817656
+bruises_49.png,hematoma,hematoma,0.99304026
+normal_57.png,sin lesión etiquetada,sin lesión etiquetada,0.9994554
+bruises_226.png,hematoma,hematoma,0.4368369
+laseration_46.png,laceración,laceración,0.5938383
+bruises_77.png,hematoma,hematoma,0.98161346
+bruises_219.png,hematoma,hematoma,0.74832046
+bruises_112.png,hematoma,hematoma,0.9664324
+burns_98.png,quemadura,quemadura,0.95908135
+burns_4.png,quemadura,quemadura,0.99920326
+laseration_23.png,laceración,laceración,0.9946771
+bruises_167.png,hematoma,hematoma,0.9989082
+burns_85.png,quemadura,quemadura,0.71636003
+abrasions_132.png,abrasión,abrasión,0.3918622
+burns_24.png,quemadura,quemadura,0.6866981
+bruises_241.png,hematoma,hematoma,0.874852
+burns_90.png,quemadura,quemadura,0.9981562
+laseration_43.png,laceración,laceración,0.998765
+abrasions_33.png,abrasión,abrasión,0.97579914
+burns_134.png,quemadura,quemadura,0.95587015
+laseration_113.png,laceración,laceración,0.9967494
+bruises_187.png,hematoma,hematoma,0.99668974
+bruises_240.png,hematoma,hematoma,0.9454784
+burns_84.png,quemadura,quemadura,0.90690005
+laseration_62.png,laceración,laceración,0.9888746
+bruises_122.png,hematoma,sin lesión etiquetada,0.5018854
+abrasions_10.png,abrasión,abrasión,0.9629038
+laseration_22.png,laceración,laceración,0.99730265

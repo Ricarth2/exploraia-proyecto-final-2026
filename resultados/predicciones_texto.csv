@@ -1,0 +1,41 @@
+texto,real,predicha,aceptada
+hey hola,saludo,saludo,True
+un saludo para ti,saludo,saludo,True
+buenas noches asistente,saludo,saludo,True
+hola cómo estás,saludo,saludo,True
+me perdí con los comandos,ayuda,despedida,False
+dime qué solicitudes admites,ayuda,despedida,False
+quiero ver el menú principal,ayuda,ayuda,True
+no sé utilizar este asistente,ayuda,privacidad,False
+generar borrador con mis observaciones,registrar,registrar,True
+deseo completar el formulario descriptivo,registrar,registrar,True
+comencemos el registro cutáneo,registrar,registrar,True
+guardar una descripción estructurada,registrar,registrar,False
+qué hago si la imagen sale borrosa,fotografia,despedida,True
+conviene iluminar sin sombras,fotografia,fotografia,True
+cómo sacar una foto útil,fotografia,fotografia,True
+hay reflejos en mi fotografía,fotografia,fotografia,True
+cómo registro una lesión en el dorso de la mano,anatomia,registrar,True
+aclara la lateralidad del sujeto,anatomia,anatomia,True
+qué significa cara anterior de la pierna,anatomia,anatomia,True
+ayúdame a nombrar la región del hallazgo,anatomia,anatomia,False
+puedo obtener dimensiones exactas sin referencia,medicion,medicion,True
+cómo comparar una longitud con la regla,medicion,medicion,True
+hay curvatura y cambia la medida,medicion,medicion,True
+quiero registrar el eje perpendicular en centímetros,medicion,registrar,True
+se puede afirmar que no hay daño profundo,limites,limites,True
+tu clasificación sustituye la exploración física,limites,clasificar,True
+puedes decir si está bien hidratado,limites,limites,True
+me recetarás algo para esta lesión,limites,registrar,True
+quiero saber cómo se almacena la información,privacidad,privacidad,False
+se publica el nombre del paciente,privacidad,privacidad,True
+cómo anonimizo las imágenes para el ejercicio,privacidad,despedida,False
+puedo usar imágenes públicas para la demostración,privacidad,fotografia,False
+cómo interpretar la salida de la CNN,clasificar,clasificar,False
+cuántos tipos distingue el clasificador,clasificar,clasificar,True
+el resultado visual necesita revisión,clasificar,clasificar,True
+qué significa el puntaje asignado a cada clase,clasificar,clasificar,True
+eso es todo por hoy,despedida,despedida,True
+puedes terminar la charla,despedida,despedida,True
+gracias y hasta luego,despedida,despedida,True
+me voy adiós,despedida,despedida,True
